@@ -733,9 +733,9 @@ function renderNav(){
 }
 function actHtml(a,d){
  var tags="";
- if(a.cost)tags+='<span class="tag">'+ic("cash")+esc(a.cost)+'</span>';
- if(a.meta)tags+='<span class="tag plain">'+ic("info")+esc(a.meta)+'</span>';
- if(a.alert)tags+='<span class="tag alert">'+ic("warn")+esc(a.alert)+'</span>';
+ if(a.cost)tags+='<span class="tag">'+ic("cash","ico")+esc(a.cost)+'</span>';
+ if(a.meta)tags+='<span class="tag plain">'+ic("info","ico")+esc(a.meta)+'</span>';
+ if(a.alert)tags+='<span class="tag alert">'+ic("warn","ico")+esc(a.alert)+'</span>';
  if(a.opt)tags+='<span class="tag opt">'+(typeof a.opt==="string"?esc(a.opt):"Opcional")+'</span>';
  var done=!!state[a.id],mq=mapQ(d,a);
  return '<article class="act'+(a.opt?' opt':'')+(done?' done':'')+'">'+
